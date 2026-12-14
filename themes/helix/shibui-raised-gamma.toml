@@ -41,6 +41,8 @@
 "ui.cursor.insert" = { fg = "ground", bg = "kin-bright" }
 "ui.linenr" = { fg = "nezumi" }
 "ui.linenr.selected" = { fg = "washi-bright" }
+"special" = { fg = "washi-bright" }
+"ui.highlight" = { fg = "washi-bright", modifiers = ["bold"] }
 "ui.cursorline" = { fg = "paper", bg = "raised" }
 "ui.statusline" = { fg = "paper", bg = "raised" }
 "ui.statusline.inactive" = { fg = "nezumi", bg = "raised" }
@@ -50,10 +52,11 @@
 "ui.popup" = { fg = "paper", bg = "raised" }
 "ui.window" = { fg = "nezumi", bg = "ground" }
 "ui.help" = { fg = "paper", bg = "raised" }
-"ui.text" = { fg = "paper" }
-"ui.text.focus" = { fg = "kin-bright" }
+"ui.text" = { fg = "washi" }
+"ui.text.focus" = { fg = "washi-bright" }
 "ui.menu" = { fg = "paper", bg = "raised" }
 "ui.menu.selected" = { fg = "kin-bright", bg = "raised" }
+"ui.picker.header" = { fg = "nezumi", bg = "raised", modifiers = ["bold"] }
 "ui.selection" = { bg = "wash" }
 "ui.virtual" = { fg = "nezumi" }
 "ui.virtual.whitespace" = { fg = "nezumi" }
