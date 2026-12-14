@@ -29,7 +29,7 @@
 "markup.bold" = { modifiers = ["bold"] }
 "markup.italic" = { modifiers = ["italic"] }
 "markup.strikethrough" = { modifiers = ["crossed_out"] }
-"markup.link.url" = { fg = "fuji", modifiers = ["underlined"] }
+"markup.link.url" = { fg = "kon", modifiers = ["italic"] }
 "markup.link.text" = { fg = "fuji" }
 "markup.quote" = { fg = "nezumi" }
 "markup.raw" = { fg = "kin-bright" }
@@ -98,6 +98,7 @@ kin          = "#ae9668"
 kin-bright   = "#c2ab87"
 ai           = "#99a2b2"
 ai-bright    = "#b2b9c3"
+kon          = "#38506f"
 fuji         = "#ac90a9"
 fuji-bright  = "#947792"
 mizu         = "#6c9490"
