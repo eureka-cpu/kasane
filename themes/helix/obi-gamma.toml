@@ -29,7 +29,7 @@
 "markup.bold" = { modifiers = ["bold"] }
 "markup.italic" = { modifiers = ["italic"] }
 "markup.strikethrough" = { modifiers = ["crossed_out"] }
-"markup.link.url" = { fg = "mizu", modifiers = ["italic"] }
+"markup.link.url" = { fg = "mizu-dim", modifiers = ["italic"] }
 "markup.link.text" = { fg = "sakura" }
 "markup.quote" = { fg = "nezumi" }
 "markup.raw" = { fg = "kaki-bright" }
@@ -102,4 +102,5 @@ kon          = "#344b68"
 sakura       = "#bc9ea9"
 sakura-bright = "#ad838f"
 mizu         = "#6c9894"
+mizu-dim     = "#587f7c"
 mizu-bright  = "#85ada9"
