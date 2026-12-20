@@ -61,7 +61,7 @@
 "ui.virtual" = { fg = "nezumi" }
 "ui.virtual.whitespace" = { fg = "nezumi" }
 "ui.virtual.ruler" = { bg = "raised" }
-"ui.virtual.indent-guide" = { fg = "sumi" }
+"ui.virtual.indent-guide" = { fg = "wash" }
 "ui.virtual.inlay-hint" = { fg = "nezumi" }
 
 "diff.plus" = { fg = "cha-bright" }
