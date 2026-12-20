@@ -29,7 +29,7 @@
 "markup.bold" = { modifiers = ["bold"] }
 "markup.italic" = { modifiers = ["italic"] }
 "markup.strikethrough" = { modifiers = ["crossed_out"] }
-"markup.link.url" = { fg = "kon", modifiers = ["italic"] }
+"markup.link.url" = { fg = "mizu", modifiers = ["italic"] }
 "markup.link.text" = { fg = "sakura" }
 "markup.quote" = { fg = "nezumi" }
 "markup.raw" = { fg = "kaki-bright" }
