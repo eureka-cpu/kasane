@@ -29,7 +29,7 @@
 "markup.bold" = { modifiers = ["bold"] }
 "markup.italic" = { modifiers = ["italic"] }
 "markup.strikethrough" = { modifiers = ["crossed_out"] }
-"markup.link.url" = { fg = "kaki", modifiers = ["italic"] }
+"markup.link.url" = { fg = "sakura-bright", modifiers = ["italic"] }
 "markup.link.text" = { fg = "sakura" }
 "markup.quote" = { fg = "nezumi" }
 "markup.raw" = { fg = "kaki-bright" }
@@ -97,7 +97,6 @@ kaki         = "#be8e74"
 kaki-bright  = "#ceab91"
 ai           = "#99a2b2"
 ai-bright    = "#b2b9c3"
-kon          = "#415773"
 sakura       = "#bc9ea9"
 sakura-bright = "#ad838f"
 mizu         = "#6c9894"

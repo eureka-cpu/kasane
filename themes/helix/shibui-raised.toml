@@ -1,0 +1,103 @@
+# kasane — shibui raised
+# Based on the ferra theme by Casper Rogild Storm <casper@asynkron.xyz>
+
+"comment" = { fg = "nezumi", modifiers = ["italic"] }
+"constant" = { fg = "fuji-bright" }
+"constant.builtin" = { fg = "fuji" }
+"function" = { fg = "kin-bright" }
+"function.macro" = { fg = "ai-bright" }
+"function.method" = { fg = "mizu-bright" }
+"keyword" = { fg = "ai-bright" }
+"operator" = { fg = "ai-bright" }
+"punctuation" = { fg = "washi" }
+"string" = { fg = "cha-bright" }
+"string.special" = { fg = "mizu" }
+"type" = { fg = "ai" }
+"type.builtin" = { fg = "ai-bright" }
+"variable" = { fg = "paper" }
+"variable.builtin" = { fg = "fuji" }
+"variable.parameter" = { fg = "cha" }
+"tag" = { fg = "cha-bright" }
+"label" = { fg = "cha-bright" }
+"attribute" = { fg = "mizu" }
+"namespace" = { fg = "mizu" }
+"module" = { fg = "mizu" }
+
+"markup.heading" = { fg = "cha-bright", modifiers = ["bold"] }
+"markup.heading.marker" = { fg = "nezumi" }
+"markup.list" = { fg = "ai-bright" }
+"markup.bold" = { modifiers = ["bold"] }
+"markup.italic" = { modifiers = ["italic"] }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
+"markup.link.url" = { fg = "fuji-bright", modifiers = ["italic"] }
+"markup.link.text" = { fg = "fuji" }
+"markup.quote" = { fg = "nezumi" }
+"markup.raw" = { fg = "kin-bright" }
+
+"ui.background" = { bg = "ground" }
+"ui.cursor" = { fg = "ground", bg = "paper" }
+"ui.cursor.match" = { fg = "ground", bg = "nezumi" }
+"ui.cursor.select" = { fg = "ground", bg = "fuji" }
+"ui.cursor.insert" = { fg = "ground", bg = "kin-bright" }
+"ui.linenr" = { fg = "nezumi" }
+"ui.linenr.selected" = { fg = "washi-bright" }
+"special" = { fg = "washi-bright" }
+"ui.highlight" = { fg = "washi-bright", modifiers = ["bold"] }
+"ui.cursorline" = { fg = "paper", bg = "raised" }
+"ui.statusline" = { fg = "paper", bg = "raised" }
+"ui.statusline.inactive" = { fg = "nezumi", bg = "raised" }
+"ui.statusline.normal" = { fg = "ground", bg = "paper" }
+"ui.statusline.insert" = { fg = "ground", bg = "kin-bright" }
+"ui.statusline.select" = { fg = "ground", bg = "fuji" }
+"ui.popup" = { fg = "paper", bg = "raised" }
+"ui.window" = { fg = "nezumi", bg = "ground" }
+"ui.help" = { fg = "paper", bg = "raised" }
+"ui.text" = { fg = "washi" }
+"ui.text.focus" = { fg = "washi-bright" }
+"ui.menu" = { fg = "paper", bg = "raised" }
+"ui.menu.selected" = { fg = "kin-bright", bg = "raised" }
+"ui.picker.header" = { fg = "nezumi", bg = "raised", modifiers = ["bold"] }
+"ui.selection" = { bg = "wash" }
+"ui.virtual" = { fg = "nezumi" }
+"ui.virtual.whitespace" = { fg = "nezumi" }
+"ui.virtual.ruler" = { bg = "raised" }
+"ui.virtual.indent-guide" = { fg = "sumi" }
+"ui.virtual.inlay-hint" = { fg = "nezumi" }
+
+"diff.plus" = { fg = "cha-bright" }
+"diff.delta" = { fg = "kin" }
+"diff.minus" = { fg = "beni-bright" }
+
+"error" = { fg = "beni-bright" }
+"warning" = { fg = "kin" }
+"info" = { fg = "paper" }
+"hint" = { fg = "paper" }
+
+"diagnostic.warning" = { underline = { color = "kin", style = "curl" } }
+"diagnostic.error" = { underline = { color = "beni-bright", style = "curl" } }
+"diagnostic.info" = { underline = { color = "paper", style = "curl" } }
+"diagnostic.hint" = { underline = { color = "paper", style = "curl" } }
+"diagnostic.unnecessary" = { modifiers = ["dim"] }
+"diagnostic.deprecated" = { modifiers = ["crossed_out"] }
+
+[palette]
+ground       = "#272c35"
+raised       = "#2f3440"
+wash         = "#353b4a"
+sumi         = "#191a20"
+nezumi       = "#535a6b"
+paper        = "#d2cbad"
+washi        = "#b0a89c"
+washi-bright = "#dad6c9"
+beni         = "#b26461"
+beni-bright  = "#c88e8a"
+cha          = "#939971"
+cha-bright   = "#aeb393"
+kin          = "#b39b6a"
+kin-bright   = "#c8b18b"
+ai           = "#9ea7ba"
+ai-bright    = "#b7bfce"
+fuji         = "#b194af"
+fuji-bright  = "#997a96"
+mizu         = "#709994"
+mizu-bright  = "#8ab1ab"

@@ -99,10 +99,9 @@ let
         doCheck = true;
         checkPhase = ''
           stale_files=""
-          for f in themes/kitty/*-gamma.conf; do
-            base=$(basename "$f")
-            if ! diff -q "$f" "$src/themes/kitty/$base" > /dev/null 2>&1; then
-              stale_files="$stale_files themes/kitty/$base"
+          for f in themes/kitty/*-gamma.conf themes/helix/*-gamma.toml; do
+            if ! diff -q "$f" "$src/$f" > /dev/null 2>&1; then
+              stale_files="$stale_files $f"
             fi
           done
           if [ -n "$stale_files" ]; then

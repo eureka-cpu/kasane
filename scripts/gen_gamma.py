@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Generate gamma-corrected kitty theme variants using piecewise linear ICC calibration.
+"""Generate gamma-corrected kitty and helix theme variants using piecewise linear ICC calibration.
 
 Usage: python3 scripts/gen_gamma.py
-Reads themes/{shibui,obi,shibui-raised,obi-raised}.conf
-Writes themes/{...}-gamma.conf
+Reads themes/kitty/{shibui,obi,shibui-raised,obi-raised}.conf and themes/helix/{...}.toml
+Writes themes/kitty/{...}-gamma.conf and themes/helix/{...}-gamma.toml
 """
 
 import os
@@ -99,6 +99,19 @@ def transform_conf(src_path, dst_path, base_name):
     print(f"  wrote {os.path.basename(dst_path)}")
 
 
+def transform_helix(src_path, dst_path):
+    with open(src_path) as f:
+        lines = f.readlines()
+
+    # The first line names the theme: "# kasane — obi" becomes "# kasane — obi gamma".
+    out = [lines[0].rstrip("\n") + " gamma\n"]
+    out += [HEX_RE.sub(lambda m: icc(m.group(0)), line) for line in lines[1:]]
+
+    with open(dst_path, "w") as f:
+        f.writelines(out)
+    print(f"  wrote {os.path.basename(dst_path)}")
+
+
 def verify():
     cases = [
         ("#0e0f10", "#161617"),
@@ -120,9 +133,9 @@ def verify():
     return ok
 
 
-THEMES_DIR = os.path.join(
-    os.path.dirname(os.path.abspath(__file__)), "..", "themes", "kitty"
-)
+ROOT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+THEMES_DIR = os.path.join(ROOT_DIR, "themes", "kitty")
+HELIX_DIR = os.path.join(ROOT_DIR, "themes", "helix")
 BASE_THEMES = ["shibui", "obi", "shibui-raised", "obi-raised"]
 
 
@@ -137,6 +150,10 @@ def main():
         src = os.path.join(THEMES_DIR, f"{base}.conf")
         dst = os.path.join(THEMES_DIR, f"{base}-gamma.conf")
         transform_conf(src, dst, base)
+        transform_helix(
+            os.path.join(HELIX_DIR, f"{base}.toml"),
+            os.path.join(HELIX_DIR, f"{base}-gamma.toml"),
+        )
     print("\nDone.")
 
 
